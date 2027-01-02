@@ -3,53 +3,48 @@ name: Word Atlas
 repoUrl: https://github.com/designfuchen/word-atlas
 projectType: real-app
 category: education
-stack: javascript
-summary: An open-source visual English vocabulary web app and companion offline iOS app covering 7,298 IELTS, TOEFL, and academic words with custom scene illustrations, 14,596 UK and US voiced example sentences, and spaced repetition.
-description: Open-source illustrated English vocabulary explorer (7,298 words, MIT code + CC BY 4.0 dataset).
+stack: react
+description: Web app for learning IELTS vocabulary with a picture, UK and US audio and spaced repetition for every word.
 platforms:
   - web
-  - ios
 licenses:
   - mit
-  - cc-by-4.0
 links:
   github: https://github.com/designfuchen/word-atlas
   website: https://0xlei.tech/words/
-  appStore: https://apps.apple.com/app/id6827459612
 tags:
   - vocabulary
   - language-learning
   - spaced-repetition
-  - fsrs
-  - pwa
   - open-dataset
 bestFor:
-  - Learning IELTS, TOEFL, and academic English vocabulary through visual scene context rather than rote translation lists.
-  - Studying or reusing a 7,298-word CC BY 4.0 illustrated lexical dataset paired with an MIT-licensed zero-login web PWA.
+  - People preparing for IELTS who remember words better with a picture and a sentence.
+  - Developers who want a reusable English vocabulary dataset with images and audio.
 whyListed:
-  - Combines a complete, zero-login web application with an open CC BY 4.0 7,298-word illustrated vocabulary dataset (6,368+ GitHub stars).
-  - Zero ad SDKs and offline-friendly architecture across both the open web PWA and companion native Swift FSRS-6 iOS app.
+  - Every word has an illustration, example sentences and UK and US recordings.
+  - The word list, images and audio can be reused under the CC BY 4.0 license.
 caveats:
-  - The open-source MIT repository covers the zero-login web app and CC BY 4.0 vocabulary dataset; the native Swift iOS companion app is distributed via the App Store.
-  - Focused specifically on English vocabulary (IELTS, TOEFL, and academic lexis) rather than general-purpose custom flashcard decks.
+  - Young project (public since October 2026), so content and features may still change.
+  - The text and illustrations were made with AI and have not all been checked by hand, so some entries may contain errors.
+  - The iPhone app is a separate product with paid features, and the hosted website can differ from the code in the repository.
+  - Translations of definitions and examples are in Chinese.
 seo:
-  title: "Word Atlas: Open Source Illustrated English Vocabulary App & Dataset"
-  description: "Word Atlas pairs 7,298 scene-illustrated English words and 14,596 UK & US voiced example sentences in an MIT web PWA and CC BY 4.0 dataset."
+  title: "Word Atlas: Illustrated IELTS Vocabulary"
+  description: Word Atlas teaches IELTS words with pictures, UK and US audio and spaced repetition in the browser. Open source under the MIT License, no account needed.
 addedAt: 2026-12-29
-updatedAt: 2026-12-29
 submittedBy: designfuchen
 ---
 
 ## What it does
 
-Word Atlas (Ciguang) is a visual English vocabulary learner backed by a 7,298-word
-open dataset licensed under CC BY 4.0 and an MIT-licensed web application that runs
-in the browser with zero login and zero ads.
+Word Atlas shows each English word as a card with an illustration, a definition, example sentences and audio in UK and US accents. You practise by choosing the word for a meaning, filling gaps, listening and spelling. Reviews are scheduled with FSRS, based on how you answered before.
 
-Each entry pairs a custom scene illustration with contextual definitions and dual
-UK & US voiced example sentences so learners anchor meaning directly to visual
-context instead of isolated bilingual glosses. A companion native Swift iOS app adds
-line-by-line verified FSRS-6 spaced repetition, offline SQLite storage, and a 120Hz
-Metal 3D vocabulary map.
+Words are grouped by topic in a star map that gets brighter as you learn. Progress stays in your browser, and you can export it before moving to another device.
 
-[Live Web App (No Login)](https://0xlei.tech/words/) · [GitHub Repository](https://github.com/designfuchen/word-atlas) · [iOS App Store](https://apps.apple.com/app/id6827459612)
+## Install
+
+Open the [web version](https://0xlei.tech/words/) without an account. To run the open-source edition yourself, you need Node.js 20 or later. The repository includes all images and audio, so the first download is large.
+
+## Compared with
+
+General flashcard apps let you make decks on any subject. Word Atlas comes with a fixed set of English words and the pictures and audio already in place.
